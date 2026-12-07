@@ -108,7 +108,7 @@
     <PackageVersion Include="NSubstitute" Version="6.2.0" />
     <!-- AZURE/WHY: PactNet runs locally (the native pact_ffi library ships in the package), and pacts are JSON files in the
          repository. A Pact Broker (PactFlow or self-hosted) would be needed only with many repositories. -->
-    <PackageVersion Include="PactNet" Version="5.0.1" />
+    <PackageVersion Include="PactNet" Version="5.1.0" />
     <PackageVersion Include="Shouldly" Version="4.3.0" />
     <!-- Integration tests with the Cosmos DB emulator in Docker. Run only with the
          SHOPFLOW_RUN_INTEGRATION_TESTS=1 variable; skipped by default (they need neither Docker nor an Azure account). -->
@@ -117,7 +117,7 @@
     <!-- WHY: no Verify library. Since version 3x it requires a licence declaration (sponsorship or a granted
          exception) in an MSBuild property, otherwise the build fails with SC021. For JSON schema snapshots a text
          comparison with a file is enough (tests/ShopFlow.Contracts.Tests/SchemaSnapshot.cs). -->
-    <PackageVersion Include="xunit.v3" Version="4.0.3" />
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
   </ItemGroup>
 
 </Project>
