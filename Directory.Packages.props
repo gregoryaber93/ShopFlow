@@ -18,19 +18,19 @@
   <ItemGroup Label="Azure SDK">
     <PackageVersion Include="Azure.Communication.Email" Version="1.1.0" />
     <PackageVersion Include="Azure.Communication.Sms" Version="1.0.2" />
-    <PackageVersion Include="Azure.Core" Version="1.65.0" />
+    <PackageVersion Include="Azure.Core" Version="1.65.1" />
     <PackageVersion Include="Azure.Identity" Version="1.21.0" />
     <PackageVersion Include="Azure.Messaging.EventHubs" Version="5.12.2" />
     <PackageVersion Include="Azure.Messaging.ServiceBus" Version="7.21.0" />
     <PackageVersion Include="Azure.Monitor.OpenTelemetry.Exporter" Version="1.10.0" />
     <PackageVersion Include="Azure.Storage.Blobs" Version="12.30.2" />
-    <PackageVersion Include="Microsoft.Azure.Cosmos" Version="3.64.0" />
+    <PackageVersion Include="Microsoft.Azure.Cosmos" Version="3.65.0" />
     <PackageVersion Include="Microsoft.Extensions.Azure" Version="1.14.1" />
     <PackageVersion Include="Microsoft.Extensions.Configuration.AzureAppConfiguration" Version="8.6.1" />
     <PackageVersion Include="Microsoft.FeatureManagement" Version="4.8.0" />
     <!-- AZURE: a StackExchange.Redis extension for Entra ID authentication: it acquires a token and renews it before
          it expires on open connections (the token lives about an hour). -->
-    <PackageVersion Include="Microsoft.Azure.StackExchangeRedis" Version="3.3.1" />
+    <PackageVersion Include="Microsoft.Azure.StackExchangeRedis" Version="4.0.0" />
     <!-- AZURE: Microsoft.Azure.Cosmos requires an explicit reference to Newtonsoft.Json in the application (a target in
          the package checks it), even when documents are serialized with System.Text.Json. The SDK uses Newtonsoft
          internally, and the explicit reference forces a patched version. -->
@@ -44,7 +44,7 @@
     <!-- Durable Functions (isolated) and the Durable Task Scheduler backend. The Microsoft.DurableTask.* packages
          (orchestration abstractions, client) come in transitively in a version compatible with the extension;
          pinning them separately would risk binary incompatibility with the extension. -->
-    <PackageVersion Include="Microsoft.Azure.Functions.Worker.Extensions.DurableTask" Version="1.22.0" />
+    <PackageVersion Include="Microsoft.Azure.Functions.Worker.Extensions.DurableTask" Version="1.24.0" />
     <PackageVersion Include="Microsoft.Azure.Functions.Worker.Extensions.DurableTask.AzureManaged" Version="1.12.0" />
     <PackageVersion Include="Microsoft.Azure.Functions.Worker.Extensions.EventHubs" Version="6.5.0" />
     <PackageVersion Include="Microsoft.Azure.Functions.Worker.Extensions.Http.AspNetCore" Version="2.1.1" />
