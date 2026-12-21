@@ -12,7 +12,7 @@
          matching the target runtime (.NET 10 LTS). The 11.x line requires .NET 11. -->
     <DotNetExtensionsVersion>10.0.15</DotNetExtensionsVersion>
     <DotNetPlatformExtensionsVersion>10.11.0</DotNetPlatformExtensionsVersion>
-    <OpenTelemetryVersion>1.21.0</OpenTelemetryVersion>
+    <OpenTelemetryVersion>1.22.0</OpenTelemetryVersion>
   </PropertyGroup>
 
   <ItemGroup Label="Azure SDK">
